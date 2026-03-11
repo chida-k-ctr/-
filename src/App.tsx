@@ -145,7 +145,7 @@ export default function App() {
                 initial={{ scale: 0.5, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 transition={{ type: "spring", damping: 12 }}
-                className="text-7xl md:text-9xl font-black mb-6 tracking-tighter leading-none text-black drop-shadow-[4px_4px_0px_#fff]"
+                className="text-9xl font-black mb-6 tracking-tighter leading-none text-black drop-shadow-[4px_4px_0px_#fff]"
               >
                 正直性格<br />
                 <span className="bg-[#FF5757] px-4 text-white neo-shadow inline-block rotate-1">診断</span>
@@ -155,7 +155,7 @@ export default function App() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5 }}
-                className="text-2xl md:text-3xl font-bold text-black/80 mb-12 max-w-2xl mx-auto leading-tight"
+                className="text-3xl font-bold text-black/80 mb-12 max-w-2xl mx-auto leading-tight"
               >
                 正直な診断結果です
               </motion.p>
@@ -224,7 +224,7 @@ export default function App() {
                     exit={{ y: -20, opacity: 0 }}
                     className="min-h-[160px] flex items-center justify-center text-center"
                   >
-                    <h2 className="text-3xl md:text-5xl font-black leading-tight text-black">
+                    <h2 className="text-5xl font-black leading-tight text-black">
                       {QUESTIONS[currentQuestionIndex].text}
                     </h2>
                   </motion.div>
@@ -279,12 +279,12 @@ export default function App() {
             animate={{ opacity: 1, scale: 1 }}
             className="min-h-screen bg-[#CB6CE6] p-6 flex flex-col items-center"
           >
-            <div className="max-w-6xl w-full bg-white neo-border neo-shadow p-8 md:p-12 my-12 relative">
+            <div className="max-w-6xl w-full bg-white neo-border neo-shadow p-12 my-12 relative">
               {/* Confetti-like elements */}
               <motion.div animate={{ rotate: 360 }} transition={{ duration: 10, repeat: Infinity }} className="absolute -top-10 -left-10 text-yellow-400"><Sparkles size={80} /></motion.div>
               <motion.div animate={{ scale: [1, 1.2, 1] }} transition={{ duration: 2, repeat: Infinity }} className="absolute -bottom-10 -right-10 text-red-500"><Heart size={80} /></motion.div>
 
-              <div className="grid md:grid-cols-2 gap-12">
+              <div className="grid grid-cols-2 gap-12">
                 <div className="space-y-6">
                   <motion.div
                     initial={{ rotate: -5 }}
@@ -295,8 +295,8 @@ export default function App() {
                   </motion.div>
                   
                   <div className="flex flex-col gap-1">
-                    <span className="text-sm md:text-base font-black opacity-60 tracking-widest uppercase">{result.title}</span>
-                    <h2 className="text-6xl md:text-8xl font-black leading-none tracking-tighter text-black">
+                    <span className="text-base font-black opacity-60 tracking-widest uppercase">{result.title}</span>
+                    <h2 className="text-8xl font-black leading-none tracking-tighter text-black">
                       {result.id}
                     </h2>
                   </div>
@@ -445,7 +445,7 @@ export default function App() {
             </div>
 
             {!isViewingOnly && (
-              <div className="max-w-4xl w-full grid md:grid-cols-4 gap-6 mb-20">
+              <div className="max-w-4xl w-full grid grid-cols-4 gap-6 mb-20">
                 <div className="bg-white p-6 neo-border neo-shadow-sm flex flex-col items-center text-center">
                   <MessageCircle size={32} className="mb-2" />
                   <span className="font-black text-sm">COMMUNICATION</span>
@@ -481,7 +481,7 @@ export default function App() {
           >
             <div className="max-w-6xl w-full">
               <div className="flex justify-between items-center mb-12">
-                <h2 className="text-5xl md:text-7xl font-black text-white tracking-tighter">16 TYPES</h2>
+                <h2 className="text-7xl font-black text-white tracking-tighter">16 TYPES</h2>
                 <button 
                   onClick={() => setStep('landing')}
                   className="p-4 bg-black text-white neo-border neo-shadow hover:bg-zinc-800 transition-colors"
@@ -490,7 +490,7 @@ export default function App() {
                 </button>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-4 gap-6">
                 {Object.values(TYPE_RESULTS).map((type) => (
                   <motion.div
                     key={type.id}
